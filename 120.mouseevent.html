@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Mouse Event</title>
+</head>
+<body>
+	<script>
+		function fun1(a) {
+			a.style.color = "red";
+			a.style.backgroundColor = "yellow";
+			a.innerHTML = "Here Mouse Over";
+		}
+		function fun2(a) {
+			a.style.color = "green";
+			a.style.backgroundColor = "pink";
+			a.innerHTML = "Here Mouse Out";
+		}
+	</script>
+	<p onmouseover="fun1(this)" onmouseout="fun2(this)">Hello Welcome To Event Handling</p>
+</body>
+</html>

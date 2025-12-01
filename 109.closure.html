@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Closure Example</title>
+</head>
+<body>
+	<script>
+		function outer() {
+			var x = 10;
+			function inner() {
+				var y = 20;
+				document.write(x + " " + y + "<br>");
+				document.write("<hr>After add : " + (x+y));
+			}
+			return inner();
+		}
+		outer();
+	</script>
+</body>
+</html>

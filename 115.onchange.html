@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>OnChange Example</title>
+</head>
+<body>
+	<script>
+		function changeColor(c) {
+			document.body.style.backgroundColor = c.value;
+			//It applies it background color as selected color.
+		}
+	</script>
+	<select onchange="changeColor(this)">
+		<option value="red">Red</option>
+		<option value="green">Green</option>
+		<option value="blue">Blue</option>
+	</select>
+</body>
+</html>

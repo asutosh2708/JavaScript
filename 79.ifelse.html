@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		function checkGrade() {
+			var grade = parseInt(document.getElementById('d').value);
+			if(grade >= 91)
+				document.write("<b>O Grade</b>");
+			else if(grade >= 81)
+				document.write("<b>A Grade</b>");
+			else if(grade >= 71)
+				document.write("<b>B Grade</b>");
+			else if(grade >= 61)
+				document.write("<b>C Grade</b>");
+			else if(grade >= 51)
+				document.write("<b>D Grade</b>");
+			else
+				document.write("<b>Fail</b>");
+		}
+	</script>
+	<input type="text" id="d">
+	<button onclick="checkGrade()">Find Grade</button>
+</body>
+</html>

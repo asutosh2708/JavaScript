@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Time</title>
+</head>
+<body>
+	<script>
+		var a = new Date();
+		document.write("<br>" + a);
+		var b = a.getHours();
+		var c = a.getMinutes();
+		var d = a.getSeconds();
+		var e = a.getMilliseconds();
+		document.write("<br>" + b + ":" + c + ":" + d + ":" + e);
+		if(b<12)
+			document.write("<br>Good Morning");
+		else if(b<17)
+			document.write("<br>Good Afternoon");
+		else
+			document.write("<br>Good Evening");
+	</script>
+</body>
+</html>

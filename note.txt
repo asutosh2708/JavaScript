@@ -1,0 +1,345 @@
+onblur()
+---------
+it is same as onchange event.
+this event is triggered when the object loses its focus.
+it is generally used in validation, i.e., when an user leaves a field it display a message.
+This event triggers when any user removes the cursor from the text field.
+117
+
+onfocus()
+----------
+This event triggers whenever any user places the cursor on the text field.
+118
+
+onmouseover()/onmouseenter()/onmousemove()
+-------------------------------------------
+All the above 3 events are same.
+It triggers whenever mouse move/enter to an element.
+
+onmouseout()/onmouseleave()
+----------------------------
+Both are same.
+It triggers when mouse moves out from an element.
+119
+120
+121
+122
+onmouseup
+----------
+It triggers when the user leaves the left click.
+onmousedown
+------------
+It triggers when the user clicks the left click.
+123
+
+onclick = onmousedown + onmouseup
+
+124
+
+onkeydown/onkeypress and onkeyup Event
+---------------------------------------
+onkeydown/onkeypress both are same and it triggers when the user is pressing the key.
+onkeyup event occurs when key released/leaves.
+125
+126
+
+onLoad event
+-------------
+It always execute when the page is loaded.
+127
+128
+129
+130
+
+oninvalid Event
+----------------
+It occurs when input fieldd is invalid.
+131
+
+oninput()
+----------
+The oninput event occurs when the value of an <input> or <textarea> element is changed.
+
+onsubmit()
+-----------
+It occurs when you submit the form
+132
+
+ondblclick()
+-------------
+It occurs when mouse double clicked.
+133
+
+onfocus()
+---------
+It occurs when an element get focused.
+134
+
+onfocusin()
+------------
+It is similar to onfocus() event.
+onfocusout()
+------------
+It occurs when an element loses its focus.
+135
+oncopy()
+--------
+It occurs when an user copy the content.
+onpaste()
+---------
+It occurs when an user paste the content.
+oncut()
+-------
+It occurs when an user cut the content.
+136
+
+onerror()
+---------
+It occurs when some error occurs.
+137
+
+Dialog / Popup Box
+-------------------
+It is used to interact with the user and helps to notify a user to receive some information.
+3 types of dialog boxes are available : 
+1.alert
+2.confirm
+3.prompt
+138
+
+onselect()
+----------
+The onselect event happens after some text has been selected.
+It is mostly used in textfield or textarea.
+slice() : It returns the start and end index.
+139
+140
+autocomplete="off"
+------------------
+Does not provide suggesstions
+
+onreset()
+---------
+141
+142
+
+Form Validation
+----------------
+Go to any popular website or any registrtion/login page, you will get a feedbackwhenyou dont enter any value in the expected format.
+Example : 
+---------
+	This field is required.
+	It cannot be empty / blank.
+	Please enter your phone number only 10 digits.
+	Please enter @ in email or any format.
+	For password please give 6 charecter or one digit or one uppercase.
+
+Reasons To Do Validation
+------------------------
+1.To get right data
+2.In a right format
+3.Forcing user to enter strong password for security
+4.Give user friendly message
+5.To decrease the load on web server
+6.Faster processing
+Note : JavaScript support client side validation.
+JSP/PHP/Servlet/ASP support server-side validation.
+Client side validation is more user-friendly than server-side validation because it provides error during form completion before form submission.
+
+JavaScript Validation Code to check if the field is empty or not
+-----------------------------------------------------------------
+143
+144
+
+Dropdown Box Validation
+-----------------------
+145
+146
+147
+
+Validation Using A Regular Expression
+-------------------------------------
+Example : 
+a		-	Match input is single a or not
+a+		-	Match input is a & may be single or more
+abc		-	Match input is abc or not
+ab?c 	-	Match a, followed by single b (optional), followed by c (abc, ac)
+ab*c 	-	Match a followed by any number of b (optional), followed by c (abc, abbbbbbbc, ac, abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc)
+a/b 	- Matches one charecter, i.e., a or b
+
+Regular Expression always start with /^ and ends with $/
+
+148
+149
+150
+
+JavaScript Regular Expression
+------------------------------
+Regular Expression commonly known as regex.
+It is used to find pattern or text.
+Without Regular Expression, we can also find or validate the string but it is required to write more line of code.
+Regular Expression are one of the most powerful tool available today for effective and efficient text processing and manipulation.
+Example :
+	->Validate an Email
+	->Phone number Validation
+	->Search Text
+	->Match a String
+	->Date format validation
+	->Zip code validation
+	->Password Validation
+	etc.
+
+Function generally used to perform the operation : 
+	->test() : Test whether a string matches a pattern or not and return true or false.
+	->search() : Search for a match within a string.
+	->replace() : Search a string and replace when matched.
+	->match() : Search a match in given String, it returns an array of information.
+
+There are two different ways to create Regular Expression object : 
+	1. Using Literal
+		Syntax: (/pattern/)
+	2. Using regular expression constructor
+		Syntax: ("pattern")
+
+Regular Expression 			Use
+------------------			----
+[a]							Matches only one charecter, i.e., 'a'
+[abc]						Matches any one charecter, i.e., 'a','b', 'c'
+ab?c 						Matches a, optionally followed by single b, followed by c. Ex : ac,abc
+ab*c 						Matches a, optionally followed by any number of b, followed by c. Ex : ac,abc,abbbbbbbbc
+a|b 						Matches either a or b
+[^abc] 						Matches any one charecter other than a,b,c
+[a-z] 						Matches any one charecter from a-z
+[A-Z] 						Matches any one charecter from A-Z
+[0-9] 						Matches any one digit from 0-9
+[a-zA-Z0-9]					Matches any one charecter from a-z or A-Z or 0-9
+
+Validate A TextField which only accepts alphabets and digits, i.e., A-Z or a-z or 0-9
+---------------------------------------------------------------------------------------
+151
+
+Pttern Modifiers
+----------------
+g 				:	Perform global match, i.e., find all occurances
+i 				:	Makes the match case insensitive
+m 				:	Match against a new line or multiline string
+					This flag is used to search or match a string in beginning or end of each line.
+					To search at beginning, we have to use (^) symbol.
+					To search at end, we have to use ($) symbol.
+
+Match a string from a given string
+-----------------------------------
+152
+
+Find All The Matches From A Given String
+-----------------------------------------
+153
+
+Find All The Matches From A Given String at Beginning Of Ecah Line
+-------------------------------------------------------------------
+154
+
+Find All The Matches From A Given String at Ending Of Ecah Line
+----------------------------------------------------------------
+155
+
+By Using Constructor
+--------------------
+156
+157
+
+158
+159
+
+a+		:	Matches one or more occurences of the letter a.
+a*		:	Matches zero or more occurences of the letter a.
+a?		:	Matches one or one occurence of the letter a.
+a{2}	:	Matches exactly 2 occurences of the letter a.
+a{2,3}	:	Matches atleast 2 but not more than 3 occurences of the letter a.
+a{2,}	:	Matches two or more occurences of the letter a.
+
+160
+161
+162
+163
+164
+165
+
+.	:	Matches any single charecter
+\d 	:	Matches any digit same as [0-9]
+\D 	:	Matches any non-digit same as [^0-9]
+\s 	:	Matches any whitespace charecter / tab charecter / newline charecter
+\S 	:	Matches any non whitespace / tab / newline charecter
+\w 	:	Matches any word charecter
+\w 	:	Matches any non word charecter
+^a 	:	Matches the letter a at the beginning of the line
+a$	:	Matches the letter a at the end of the line
+\b 	:	Matches the word at the beginning of each word in a string
+
+166
+
+Example of \d
+--------------
+167
+
+Example of \D
+--------------
+168
+
+Example of \s (Convert Space to Hyphen)
+---------------------------------------
+169
+
+Example of \S
+--------------
+170
+
+Example of \w
+--------------
+Matches any word charecter [A-Za-z0-9]
+171
+Example of \W
+--------------
+Matches any non word charecter [^A-Za-z0-9]
+172
+
+173
+
+\bcar 	:	Matches the word car at the beginning of each word in a string
+174
+
+car\b 	:	Matches the word car at the end of each word in a string
+
+How To Handle Special Charecter
+--------------------------------
+hyphen, *, ?, /
+Slash(\) is used to handle the special charecters.
+Example : * is a special charecter, that means when we are writing *, it checks 0 or more occurences of the preceding charecter, i.e., /a*/ means matches 0 or more "a".
+
+How To Handle *
+----------------
+176
+
+How To Handle /
+----------------
+177
+
+How To Handle .
+----------------
+178
+
+Date Validation
+----------------
+179
+
+Email Validation
+----------------
+180
+
+Image Validation
+----------------
+181
+
+Password Validation
+-------------------
+182

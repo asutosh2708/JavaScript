@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Factorial</title>
+</head>
+<body>
+	<script>
+		function factorial() {
+			var n = document.getElementById("a").value;
+			var fact = 1;
+			var c = 1;
+			while(c<=n) {
+				fact *= c;
+				c++;
+			}
+			document.write("<b>Factorial of " + n + " is " + fact);
+		}
+	</script>
+	<input type="text" id="a">
+	<button onclick="factorial()">Factorial</button>
+</body>
+</html>

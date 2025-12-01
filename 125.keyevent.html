@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>KeyEvent</title>
+</head>
+<body>
+	<script>
+		function keydown(e) {
+			e.style.backgroundColor="aqua";
+			e.style.color="red";
+		}
+		function keyup() {
+			document.getElementById("a1").style.backgroundColor="orange";
+			document.getElementById("a1").style.color="lime";
+		}
+	</script>
+	<input type="text" id="a1" onkeydown="keydown(this)" onkeyup="keyup()">
+</body>
+</html>

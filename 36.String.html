@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>String</title>
+</head>
+<body>
+	<script>
+		var s1 = "hello";
+		var s2 = "hello";
+		var s3 = new String("hello");
+		var s4 = new String("hello");
+		document.write(s1 + " " + s2+ " " + s3+ " " + s4 + "<br>");
+		document.write((s1==s2) + "<br>");//here check the value
+		document.write((s2==s3) + "<br>");//here check the value
+		document.write((s3==s4) + "<br>");//here check the object
+		document.write("<br>" + typeof(s1));
+		document.write("<br>" + typeof(s2));
+		document.write("<br>" + typeof(s3));
+		document.write("<br>" + typeof(s4));
+	</script>
+</body>
+</html>

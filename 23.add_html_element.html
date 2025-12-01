@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<script>
+		window.addEventListener("load",display);
+		function display() {
+			/*To create an HTML element, following is the syntax. Here we can create a paragraph, i.e., <p>...</p>*/
+			var a = document.createElement("p");
+			/*Here we are creating a text*/
+			var b = document.createTextNode("Hello Welcome");
+			/*Here that text will be assigned to <p> tag, i.e., <p>Hello Welcome</p>*/
+			a.appendChild(b);
+			document.getElementById("div1").appendChild(a);
+		}
+	</script>
+</head>
+<body>
+	<div id="div1">
+		<p id="p1">P1</p>
+		<p id="p2">P2</p>
+	</div>
+</body>
+</html>

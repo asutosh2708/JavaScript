@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Self Invoking</title>
+</head>
+<body>
+	<p id="a"></p>
+	<script>
+		(function(a,b) {
+			document.write("<br>After Multiply : " + a*b);
+			document.write("<br>Hello");
+			document.write("<br>This function called itself");
+		})(10,20);
+	</script>
+</body>
+</html>

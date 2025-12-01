@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Break</title>
+</head>
+<body>
+	<script>
+		function show() {
+			var text="";
+			var i;
+			for(i=0; i<10; i++) {
+				document.write("<br>Hello");
+				if(i==3) {
+					continue;
+				}
+				document.write("<br>" + i + "<hr>");
+			}
+		}
+		show();
+		document.write("<br>OK");
+	</script>
+</body>
+</html>

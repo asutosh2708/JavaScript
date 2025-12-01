@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>onfocus</title>
+</head>
+<body>
+	<script>
+		function changein(e) {
+			e.style.background="aqua";
+		}
+		function changeout(e) {
+			e.style.background="lime";
+		}
+	</script>
+	<input type="text" id="n" onfocusin="changein(this)" onfocusout="changeout(this)">
+</body>
+</html>

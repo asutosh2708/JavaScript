@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Special</title>
+</head>
+<body>
+	<script>
+		var x=10,y=20,z=30;
+		document.write(x," ",y," ",z);
+		var student=
+		{
+			roll:100,
+			name:"Raja"
+		}
+		document.write("<hr>" + student.roll + " " + student.name);
+		delete student.roll;
+		document.write("<hr>" + student.roll + " " + student.name);
+		var arr=['BBSR','CTC','PURI'];
+		document.write("<hr>");
+		document.write(0 in arr);
+		document.write("<hr>");
+		document.write(arr instanceof Array);
+		document.write("<hr>");
+		document.write(arr instanceof Object);
+		document.write("<hr>");
+		document.write(arr instanceof String);
+		document.write("<hr>");
+		document.write(typeof arr);
+	</script>
+</body>
+</html>

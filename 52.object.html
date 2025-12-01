@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var student = 
+		{
+			name : "Asutosh",
+			college : "ITER"
+		}
+		function dochange(std) {
+			std.name = "Sujit";
+			std.college = "KIIT";
+		}
+		document.write("Before change by reference : <hr>")
+		document.write("<br>Student Name : " + student.name);
+		document.write("<br>Student College : " + student.college);
+		dochange(student);//Here we are passing an object
+		document.write("<hr>After change by reference : <hr>")
+		document.write("<br>Student Name : " + student.name);
+		document.write("<br>Student College : " + student.college);
+	</script>
+</body>
+</html>

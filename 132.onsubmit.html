@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<script>
+		var pass;
+		var cpass;
+		function getText1() {
+			pass=document.getElementById("pass").value;
+		}
+		function getText2() {
+			cpass=document.getElementById("cpass").value;
+		}
+		function doValidate() {
+			if(pass==undefined) {
+				alert('Password field cannot be empty.');
+				return false;
+			}
+			else if(cpass==undefined) {
+				alert('Confirm Password field cannot be empty.');
+				return false;
+			}
+			else if(pass!=cpass) {
+				alert('Password and Confirm Password does not match');
+				return false;
+			}
+			else {
+				alert('Success');
+				return true;
+			}
+		}
+	</script>
+</head>
+<body>
+	<form onsubmit="return doValidate()" action="welcome.html">
+		<pre>
+			Password         : <input type="password" id="pass" oninput="getText1()"><br>
+			Confirm Password : <input type="password" id="cpass" oninput="getText2()"><br>
+						<button>Submit</button>
+		</pre>
+	</form>
+</body>
+</html>

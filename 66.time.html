@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Live Time</title>
+	<script>
+		function myDatetime() {
+			setInterval(getMyTime,1000);//1000 milliseconds
+		}
+		function getMyTime() {
+			var a = new Date();
+			document.getElementById("dt").innerHTML = a.toLocaleString();
+		}
+	</script>
+</head>
+<body onload="myDatetime()">
+	<p id="dt">Live Date and Time : </p>
+</body>
+</html>

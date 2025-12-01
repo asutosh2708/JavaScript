@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Regex Date Validation</title>
+</head>
+<body>
+	<script>
+		function doValidation() {
+			var input = document.myForm.user.value;
+			var regex=/(\.jpg|\.jpeg|\.png|\.gif)$/i;
+			if(regex.test(input))
+				alert("Valid File");
+			else {
+				alert("Not Valid File");
+				return false;
+			}
+		}
+	</script>
+	<form onsubmit="return doValidation()" action="next.html" name="myForm">
+		<input type="file" name="user">
+		<input type="submit" value="Validate">
+	</form>
+</body>
+</html>

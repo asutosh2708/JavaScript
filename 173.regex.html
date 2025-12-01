@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var names = ["Sujit Mishra", "Saswat Nayak", "Asutosh MohapatrA"]
+		var regex1 = /^s/i;
+		for (var name of names) {
+			if(regex1.test(name))
+				document.write("<h3>" + name);
+		}
+		var regex2 = /a$/i;
+		for (var name of names) {
+			if(regex2.test(name))
+				document.write("<h3>" + name);
+		}
+	</script>
+</body>
+</html>

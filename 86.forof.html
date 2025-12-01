@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>For Of</title>
+</head>
+<body>
+	<script>
+		var student = ["Raja","Rani",'Rama'];
+		for(v of student) {
+			document.write(v + " ");
+		}
+		document.write("<hr>");
+		for(v in student) {
+			document.write(v + " ");
+		}
+		document.write("<hr>");
+		for(var i=0; i<student.length; i++) {
+			document.write(student[i] + " ");
+		}
+	</script>
+</body>
+</html>

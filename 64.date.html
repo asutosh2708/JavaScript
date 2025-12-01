@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Find Month</title>
+</head>
+<body>
+	<script>
+		var a = new Date();
+		document.write("<br>" + a);
+		var b = a.getMonth();//Here it returns the index(0-January)
+		document.write("<br>" + b);
+		var c = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+		document.write("<br>" + c[b]);
+		var d = a.getDate();
+		document.write("<br>" + d);
+		switch(d) {
+			case 1:
+			case 21:
+			case 31:e="st";break;
+			case 2:
+			case 22:e="nd";break;
+			case 3:
+			case 23:e="rd";break;
+			default:e="th";
+		}
+		document.write("<br>It is : " + d + e.sup());
+	</script>
+</body>
+</html>

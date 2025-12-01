@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>onmouseup & onmousedown</title>
+</head>
+<body>
+	<script>
+		function test1(a) {
+			a.style.color="red";
+			a.style.backgroundColor="yellow";
+			a.innerHTML="Mouse-Down"
+		}
+		function test2(a) {
+			a.style.color="green";
+			a.style.backgroundColor="orange";
+			a.innerHTML="Mouse-Up"
+		}
+	</script>
+	<p onmousedown="test1(this)" onmouseup="test2(this)">Mouse Up / Mouse Down</p>
+</body>
+</html>

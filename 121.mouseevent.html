@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		function showImage(myImage) {
+			myImage.style.height = "200px";
+			myImage.style.width = "200px";
+			myImage.style.cursor = "pointer";
+		}
+		function normalImage(myImage) {
+			myImage.style.height = "100px";
+			myImage.style.width = "100px";
+		}
+	</script>
+	<img src="images/2.jpeg" style="height: 100px; width: 100px;" onmouseover="showImage(this)" onmouseout="normalImage(this)">
+</body>
+</html>

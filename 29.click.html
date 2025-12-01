@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<ul class="course">
+		<li class="item">Java</li>
+		<li class="item">.Net</li>
+	</ul>
+	<ul class="course">
+		<li class="item">C</li>
+		<li class="item">C++</li>
+	</ul>
+	<button onclick="show()">Click Here</button>
+	<script>
+		function show() {
+			var x = document.getElementsByClassName("course")[1];
+			x.getElementsByClassName("item")[1].innerHTML = "UI";
+		}
+	</script>
+</body>
+</html>

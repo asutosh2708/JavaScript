@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>String</title>
+</head>
+<body>
+	<script>
+		var s = "Hi Hello Bye hi";
+		document.write(s.toUpperCase() + "<br>");//all caps
+		document.write(s.toLowerCase() + "<br>");//all small
+		document.write(s.charAt(0) + "<br>");//char at particular index
+		document.write(s.codePointAt(0) + "<br>");//return ascii value
+		document.write(s.trim() + "<br>");//remove spaces from both side
+		document.write("<hr>");
+		var s1 = "  ok  ";
+		document.write(s1 + "<br>");
+		document.write(s1.length + "<br>");
+		var s2 = s1.trim();
+		document.write(s2.length + "<br>");
+	</script>
+</body>
+</html>

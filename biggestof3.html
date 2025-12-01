@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Biggest Of 3</title>
+</head>
+<body>
+	<script>
+		var n1,n2,n3;
+		function setValue() {
+			n1 = document.getElementById("a").value;
+			n2 = document.getElementById("b").value;
+			n3 = document.getElementById("c").value;
+		}
+		function biggest() {
+			if(n1>n2 && n1>n3)
+				document.write(n1 + " is the biggest");
+			else if(n2>n1 && n2>n3)
+				document.write(n2 + " is the biggest");
+			else
+				document.write(n3 + " is the biggest");
+		}
+		function smallest() {
+			if(n1<n2 && n1<n3)
+				document.write(n1 + " is the smallest");
+			else if(n2<n1 && n2<n3)
+				document.write(n2 + " is the smallest");
+			else
+				document.write(n3 + " is the smallest");
+		}
+	</script>
+	Number 1 : <input type="number" id="a"><br>
+	Number 2 : <input type="number" id="b"><br>
+	Number 3 : <input type="number" id="c" oninput="setValue()"><br>
+	<button onclick="biggest()">Biggest</button>
+	<button onclick="smallest()">Smallest</button>
+	<p id="res"></p>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Regex Date Validation</title>
+</head>
+<body>
+	<script>
+		function doValidation() {
+			var input = document.myForm.user.value;
+			var regex=/^([a-zA-Z0-9_\.])+\@gmail.com$/;
+			var regex1=/^([a-zA-Z0-9_\.\-])+\@(([a-zA-Z0-9\-])+\.)+([a-zA-Z0-9]{2,12})+$/;
+			if(regex.test(input))
+				alert("Valid Email");
+			else {
+				alert("Not Valid Email");
+				return false;
+			}
+		}
+	</script>
+	<form onsubmit="return doValidation()" action="next.html" name="myForm">
+		<input type="text" name="user">
+		<input type="submit" value="Validate">
+	</form>
+</body>
+</html>

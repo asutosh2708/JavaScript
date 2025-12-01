@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var x = 10;//global
+		show();
+		display();
+		function show() {
+			document.write("<br>X : " + x);
+			y = 22;//global as not declared with var
+			document.write("<br>Y : " + y);
+			window.z = 30;
+			document.write("<br>Z : " + z);
+		}
+		function display() {
+			document.write("<br>X : " + x);
+			document.write("<br>Y : " + y);
+			document.write("<br>Z : " + z);
+		}
+	</script>
+</body>
+</html>

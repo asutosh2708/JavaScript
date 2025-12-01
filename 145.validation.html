@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Validation</title>
+	<script>
+		function validation() {
+			var course = document.myForm.course.value;
+			if(course == "") {
+				alert('Please Select Any Course');
+				return false;
+			}
+			else {
+				alert('Successfully Selected...');
+			}
+		}
+	</script>
+</head>
+<body onload="document.myForm.course.focus()">
+	<form onsubmit="return validation()" action="next.php" name="myForm">
+		<select name="course">
+			<option value="">Select</option>
+			<option value="Core Java">Core Java</option>
+			<option value="Advance Java">Advance Java</option>
+			<option value="Oracle">Oracle</option>
+			<option value="UI Technologies">UI Technologies</option>
+		</select>
+		<input type="submit" value="Submit">
+	</form>
+</body>
+</html>

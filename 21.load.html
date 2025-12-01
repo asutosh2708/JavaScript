@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<script>
+		/*Here we are loading the body part, it will call display().
+		If we delete the following statement, then we have to use onload() method in <body> tag.*/
+		window.addEventListener("load",display);
+		function display() {
+			/*If we delete the following statement, then we have to use onClick() method in <input> tag.*/
+			document.getElementById("a").addEventListener("click",show);
+		}
+		function show() {
+			alert("Welcome");
+		}
+	</script>
+</head>
+<body>
+	<input type="button" value="Call Function" id="a">
+</body>
+</html>

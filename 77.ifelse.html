@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Conditional Example</title>
+</head>
+<body>
+	<script>
+		function show() {
+			var book = document.getElementById('Demo').value;
+			if(book=='Math') {
+				document.write("<b>Math Book</b>");
+			}
+			else {
+				alert("Other Book");
+			}
+		}
+	</script>
+	<input id="Demo">
+	<button onclick="show()">Check</button>
+</body>
+</html>

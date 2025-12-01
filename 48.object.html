@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var student = 
+		{
+			name : "Asutosh",
+			college : "ITER"
+		}
+		/*It creates a new object of student type*/
+		var s1 =  Object.create(student);
+		document.write("<br>Student Name : " + student.name);
+		document.write("<br>Student College : " + student.college);
+		document.write("<br>S1 Name : " + s1.name);
+		document.write("<br>S1 College : " + s1.college);
+		s1.name="Sujit";
+		s1.college="Trident";
+		document.write("<br>S1 Name : " + s1.name);
+		document.write("<br>S1 College : " + s1.college);
+	</script>
+</body>
+</html>

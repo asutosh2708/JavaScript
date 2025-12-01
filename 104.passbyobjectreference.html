@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pass By Object Reference</title>
+</head>
+<body>
+	<script>
+		function display(s) {
+			document.write("<br>Before Modify within display" + s.name + " " + s.location + "<hr>");
+			s.name="Avinash";
+			s.location="Jatni";
+			document.write("<br>After Modify within display" + s.name + " " + s.location + "<hr>");
+		}
+		var students = {
+			name:"Sujit",
+			location:"BBSR"
+		}
+		document.write("<br>Before Modify outside display" + students.name + " " + students.location + "<hr>");
+		display(students);
+		document.write("<br>After Modify outside display" + students.name + " " + students.location + "<hr>");
+	</script>
+</body>
+</html>

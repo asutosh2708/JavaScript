@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var person =
+		{
+			firstname:"Ravi",
+			lastname:"Das",
+			age:25,
+			fullname:function() {
+				return this.firstname + " " + this.lastname + " " + this.age;
+			}
+		};
+		
+		document.write("<h1>Full name : " + person.fullname());
+	</script>
+</body>
+</html>

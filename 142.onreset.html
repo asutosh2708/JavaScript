@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title> 
+</head>
+<body>
+	<script>
+		function validateConfirmation() {
+			var status=confirm ("Do you want to reset the form");
+			if(status) 
+				document.getElementById("myForm").reset();
+		}
+	</script>
+	<form id="myForm" action="next.html">
+		<pre>
+			Name 		:	<input type="text" name="name">	<br>
+			Branch 		:	<input type="text" name="name">	<br>
+			college 	:	<input type="text" name="name"><br>
+			Roll 		:	<input type="text" name="name"><br>
+			Emailid 	:	<input type="text" name="name"><br>
+			Mobile-No 	:	<input type="text" name="name"><br>
+							<input type="reset" value="RESET" onclick="validateConfirmation()"> <input type="submit" value="SUBMIT" onclick="validateConfirmation()"> <input type="button" value="BUTTON" onclick="validateConfirmation()">
+		</pre>
+	</form>
+</body>
+</html>

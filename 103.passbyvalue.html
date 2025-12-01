@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Pass By Value</title>
+</head>
+<body>
+	<script>
+		function display(x,y) {
+			document.write("<br>Before Modify Within display : " + x + " " + y);
+			x=30;
+			y=40;
+			document.write("<br>After Modify Within display : " + x + " " + y);
+		}
+		var x = 10, y = 20;
+		document.write("<br>Before call outside display : " + x + " " + y);
+		display(x,y);
+		document.write("<br>After call outside display : " + x + " " + y);
+	</script>
+</body>
+</html>

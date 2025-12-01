@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Function Constructor</title>
+</head>
+<body>
+	<p id="demo"></p>
+	<script>
+		var func=new Function("x","y","var c = x*y; document.write('<br>Hi<br>'); document.write('Value of c is : '+c); return c;");
+		function secondFunction() {
+			var result;
+			result = func(10,20);
+			document.write("<hr>" + result);
+		}
+	</script>
+	<form>
+		<input type="button" onclick="secondFunction()" value="Click Me">
+	</form>
+</body>
+</html>

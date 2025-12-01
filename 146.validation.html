@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Validation</title>
+	<script>
+		function doValidation() {
+			var status = "";
+			if(document.getElementById('html').checked)
+				status = 1;
+			if(document.getElementById('css').checked)
+				status = 1;
+			if(document.getElementById('bs').checked)
+				status = 1;
+			if(document.getElementById('js').checked)
+				status = 1;
+			if(document.getElementById('jq').checked)
+				status = 1;
+			if(status == 1)
+				alert("Successfully Checked");
+			else {
+				alert("Please check atleast one");
+				return false;
+			}
+		}
+	</script>
+</head>
+<body>
+	<form onsubmit="return doValidation()" action="next.html" name="myForm">
+		<input type="checkbox" name="course" value="HTML" id="html">HTML
+		<input type="checkbox" name="course" value="CSS" id="css">CSS
+		<input type="checkbox" name="course" value="Bootstrap" id="bs">Bootstrap
+		<input type="checkbox" name="course" value="JavaScript" id="js">JavaScript
+		<input type="checkbox" name="course" value="JQuery" id="jq">JQurey
+		<br>
+		<input type="submit" value="Submit">
+	</form>
+</body>
+</html>

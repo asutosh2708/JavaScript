@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Validation</title>
+	<script>
+		function doValidation() {
+			var x = document.myForm.user.value;
+			var y = /^a$/;
+			/*Here only accept single 'a' charecter*/
+			var z = y.test(x);
+			/*It is a pre-defined function, check x is match with y or not and return true or false.*/
+			if(z==true)
+				alert("Successfully Entered");
+			else {
+				alert("Please enter only 'a'");
+				return false
+			}
+		}
+	</script>
+</head>
+<body>
+	<form onsubmit="return doValidation()" action="next.jsp" name="myForm">
+		<input type="text" name="user">
+		<input type="submit" value="Submit">
+	</form>
+</body>
+</html>

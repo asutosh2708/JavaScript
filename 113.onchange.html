@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>OnChange Event</title>
+</head>
+<body>
+	<script>
+		function changeText() {
+			var text = document.getElementById('myText');
+			//return the textfield object
+			var s = text.value.toUpperCase();
+			text.value = s;
+			//After converting to uppercase, re-assign the value into input field.
+			document.getElementById("msg").innerHTML = "Your Converted Text is : " + s;
+
+		}
+	</script>
+	<input type="text" name="" id="myText" onchange="changeText()">
+	<p id="msg"></p>
+</body>
+</html>

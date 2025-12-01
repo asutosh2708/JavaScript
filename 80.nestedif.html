@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var java = parseInt(prompt("Enter the Mark of Java","O-100"));
+		var oracle = parseInt(prompt("Enter the Mark of Oracle","O-100"));
+		var ui = parseInt(prompt("Enter the Mark of UI","O-100"));
+		document.write("<br>Java : " + java);
+		document.write("<br>Oracle : " + oracle);
+		document.write("<br>UI : " + ui);
+		var total = java + oracle + ui;
+		document.write("<br>Total : " + total);
+		var avg = total/3;
+		document.write("<br>Average : " + avg + "<br>");
+		if(java>=35 && oracle>=35 && ui>=35) {
+			document.write("<b>Passed");
+			if(avg>=35 && avg<60)
+				document.write("<b>Grade C</b>");
+			else if(avg>=60 && avg<80)
+				document.write("<b>Grade B</b>");
+			else
+				document.write("<b>Grade A</b>");
+		}
+		else
+			document.write("<b>Fail</b>");
+	</script>
+</body>
+</html>

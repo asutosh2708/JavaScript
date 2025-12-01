@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>For In</title>
+</head>
+<body>
+	<script>
+		var student = {};
+		function setValue() {
+			student.sname = document.getElementById("a1").value;
+			student.sroll = document.getElementById("b1").value;
+			student.scgpa = document.getElementById("c1").value;
+		}
+		function printDetails() {
+			var result = "";
+			var x;
+			for(x in student) {
+				result += student[x] + " ";
+			}
+			document.getElementById("demo").innerHTML = result;
+		}
+	</script>
+	<pre>
+					<h1>Student Form</h1>
+		Enter Name :        <input type="text" id="a1">
+
+		Enter Roll :        <input type="text" id="b1">
+
+		Enter CGPA :        <input type="text" id="c1" oninput="setValue()">
+		
+					<button onclick="printDetails()">Submit</button>
+		<p id="demo"></p>
+	</pre>
+</body>
+</html>

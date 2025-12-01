@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Regex Date Validation</title>
+</head>
+<body>
+	<script>
+		function doValidation() {
+			var input = document.myForm.user.value;
+			var regex=/^(\d{1,2}\/\d{1,2}\/\d{4})$/;
+			var status = regex.test(input);
+			if(status==true)
+				alert("Matched");
+			else {
+				alert("Not Matched");
+				return false;
+			}
+		}
+	</script>
+	<form onsubmit="return doValidation()" action="next.html" name="myForm">
+		<input type="text" name="user" placeholder="dd/mm/yyyy">
+		<input type="submit" value="Validate">
+	</form>
+</body>
+</html>

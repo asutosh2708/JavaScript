@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>String</title>
+</head>
+<body>
+	<script>
+		var s = "Hi Hello Bye hi";
+		var s1 = s.replace("Hi","Hey");
+		document.write(s1 + "<br>");
+		var s2 = s.replace(/Hi/g,"Hey");
+		//use regular xpression to replace in all
+		document.write(s2 + "<br>");
+		var s3 = s.replace(/Hi/gi,"Hey");
+		//i for case insensitive
+		document.write(s3 + "<br>");
+	</script>
+</body>
+</html>

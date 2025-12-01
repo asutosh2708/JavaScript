@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>onfocus</title>
+</head>
+<body>
+	<script>
+		function setFocus(e) {
+			e.style.color="red";
+			e.style.backgroundColor="yellow";
+		}
+		function setBlur(e) {
+			e.style.color="green";
+			e.style.backgroundColor="tomato";
+		}
+	</script>
+	<input type="text" name="" onfocus="setFocus(this)" onblur="setBlur(this)">
+</body>
+</html>

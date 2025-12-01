@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		function changeText(text) {
+			var s = text.value.toUpperCase();
+			text.value = s;
+			document.getElementById("msg").innerHTML = "Your Converted Text is : " + s;
+
+		}
+	</script>
+	<input onchange="changeText(this)">
+	<p id="msg"></p>
+</body>
+</html>

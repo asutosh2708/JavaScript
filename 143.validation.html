@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Input Vaidation</title>
+</head>
+<body onload="document.myForm.username.focus()">
+	<script>
+		function validation() {
+			var un=document.myForm.username.value;
+			if(un=="") {
+				alert("Please enter username");
+				document.myForm.username.focus()
+				return false;//to stop from going to next page
+			}
+			else
+				alert("Succesfully Entered");
+		}
+	</script>
+	<form onsubmit="return validation()" action="next.jsp" name="myForm">
+		<pre>
+			Username : <input type="text" name="username">
+						<input type="submit" value="SUBMIT">
+		</pre>
+	</form>
+</body>
+</html>

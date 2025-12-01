@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Function Constructor</title>
+</head>
+<body>
+	<p id="demo"></p>
+	<script>
+		var result = new Function("a","b","return a*b");
+		document.getElementById("demo").innerHTML=result(10,20);
+	</script>
+</body>
+</html>

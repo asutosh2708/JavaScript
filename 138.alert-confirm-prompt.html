@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Alert Confirm Prompt</title>
+</head>
+<body>
+	<script>
+		function display() {
+			var text = prompt("Enter Your Name");
+			if(text!=null) {
+				if(text.length!=0) {
+					document.write("Your Name : " + text);
+				}
+				else {
+					document.write("You have not entered any name.");
+				}
+			}
+			//if click on cancel, it returns null
+			else {
+				document.write("You cancelled.");
+			}
+		}
+	</script>
+	<button onclick="display()">Click</button>
+</body>
+</html>

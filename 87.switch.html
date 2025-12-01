@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Switch</title>
+</head>
+<body>
+	<script>
+		var grade="";
+		var res=""
+		function setValue() {
+			grade = document.getElementById("b1").value;
+		}
+		function printValue() {
+			switch(grade) {
+				case 'A' : res = "Your mark is above 75";
+						   break;
+				case 'B' : res = "Your mark is between 60 and 75";
+						   break;
+				case 'C' : res = "Your mark is between 50 and 60";
+						   break;
+				case 'D' : res = "Your mark is between 30 and 50";
+						   break;
+				case 'F' : res = "Your mark is less than 30";
+						   break;
+				default : res="Please enter a valid grade";
+						  break;
+			}
+			document.getElementById("b1").value = res;
+			document.getElementById("a1").innerHTML = res;
+		}
+	</script>
+	<input type="" name="" oninput="setValue()" id="b1">
+	<button onclick="printValue()">Find Result</button>
+	<p id="a1"></p>
+</body>
+</html>

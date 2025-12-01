@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>onselect</title>
+</head>
+<body>
+	<textarea onselect="doSelect(this)">Hello Welcome to JS</textarea>
+	<script>
+		function doSelect(text) {
+			alert(text.value.slice(text.selectionStart,text.selectionEnd));
+		}
+	</script>
+</body>
+</html>

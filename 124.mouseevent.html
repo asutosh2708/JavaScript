@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		function findResult(e) {
+			var x = parseInt(document.myForm.a.value);
+			var y = parseInt(document.myForm.b.value);
+			var z = document.myForm.c;
+			if(e=="+")
+				z.value=x+y;
+			if(e.value=="-")
+				z.value=x-y;
+			if(e.value=="*")
+				z.value=x*y;
+			if(e.value=="/")
+				z.value=x/y;
+			if(e.value=="%")
+				z.value=x%y;
+		}
+	</script>
+	<form name="myForm">
+		<pre>
+			Number1 : <input type="text" name="a" value="10"><br>
+
+			Number2 : <input type="text" name="b" value="20"><br>
+
+			Result  : <input type="text" name="c"><br>
+
+		</pre>
+			<input type="button" value="+" onclick="findResult(this.value)">
+			<input type="button" value="-" onclick="findResult(this)">
+			<input type="button" value="*" onclick="findResult(this)">
+			<input type="button" value="/" onclick="findResult(this)">
+			<input type="button" value="%" onclick="findResult(this)">
+	</form>
+</body>
+</html>

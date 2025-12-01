@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>cut copy paste</title>
+</head>
+<body>
+	<script>
+		function copy1() {
+			document.getElementById("msg").innerHTML="Text Copied";
+		}
+		function paste1() {
+			document.getElementById("msg").innerHTML="Text Pasted";
+		}
+		function cut1() {
+			document.getElementById("msg").innerHTML="Text Cut";
+		}
+
+	</script>
+	<input type="text" oncopy="copy1()" onpaste="paste1()" oncut="cut1()"><span id="msg"></span>
+</body>
+</html>
+<!-- 
+	Ctrl + C : Copy
+	Ctrl + V : Paste
+	Ctrl + X : Cut
+ -->

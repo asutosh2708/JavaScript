@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Multiple If</title>
+</head>
+<body>
+	<script>
+		function checkGrade() {
+			var mark = parseInt(document.getElementById("d").value);
+			if(mark>=91)
+				document.write("<b>Grade E</b>");
+			if(mark>=50 && mark<=90)
+				document.write("<b>Grade Pass</b>");
+			if(mark<50)
+				document.write("<b>Fail</b>");
+		}
+	</script>
+	<input type="text" id="d">
+	<button onclick="checkGrade()">Check</button>
+</body>
+</html>

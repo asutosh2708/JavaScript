@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Validation</title>
+	<script>
+		function doValidation() {
+			var g = document.myForm.gender;
+			var len = g.length;
+			var status = "";
+			for(var i=0; i<len; i++) {
+				if(g[i].checked) {
+					status = 1;
+					break;
+				}
+			}
+			if(status==1)
+				alert("Successfully Checked.");
+			else {
+				alert("Please check any one.");
+				return false;
+			}
+		}
+	</script>
+</head>
+<body>
+	<form onsubmit="return doValidation()" action="next.html" name="myForm">
+		<input type="radio" name="gender" value="male" id="male">Male
+		<input type="radio" name="gender" value="female" id="female">Female
+		<br>
+		<input type="submit" value="Submit">
+	</form>
+</body>
+</html>

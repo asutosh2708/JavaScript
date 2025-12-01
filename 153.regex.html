@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var regex = /[DF]ear/;
+		var str = "Dear dear dont Fear fear";
+		var matches = str.match(regex);
+		document.write("<hr>" + matches);/*Display 1st match*/
+
+		var regex = /[DF]ear/g;/*Fin all matches but case sensitive*/
+		var str = "Dear dear dont Fear fear";
+		var all_matches = str.match(regex);
+		document.write("<hr>" + all_matches);/*Display all matches but case sensitive*/
+
+		var regex = /[DF]ear/gi;/*Fin all matches but case insensitive*/
+		var str = "Dear dear dont Fear fear";
+		var all_matches = str.match(regex);
+		document.write("<hr>" + all_matches);/*Display all matches but case insensitive*/
+	</script>
+</body>
+</html>

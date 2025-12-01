@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>OnChange</title>
+</head>
+<body>
+	<script>
+		function openWebsite(w) {
+			window.open(w);
+		}
+	</script>
+	<select onchange="openWebsite(this.value)">
+		<option value="http://www.google.co.in">Google</option>
+		<option value="http://www.thetechpoint.in">TheTechPoint</option>
+		<option value="http://www.facebook.com">Facebook</option>
+	</select>
+</body>
+</html>

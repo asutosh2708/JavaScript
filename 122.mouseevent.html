@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<style>
+		.i {
+			height: 300px;
+			width: 300px;
+		}
+		.x {
+			height: 100px;
+			width: 100px;
+		}
+		.z1 {
+			height: 400px;
+			width: 400px;
+			float: right;
+			margin-top: -400px;
+			margin-right: 300px;
+			border-radius: 100px;
+			display: none;
+		}
+	</style>
+</head>
+<body>
+	<script>
+		function zoomIn(x) {
+			document.getElementById('z').src = x.src;
+			document.getElementById('z').style.display = "block";
+		}
+		function zoom1(x) {
+			document.getElementById('d').src = x.src;
+		}
+		function zoomOut(x) {
+			document.getElementById("z").style.display = "none";
+		}
+	</script>
+	<img src="images/2.jpeg" class="i" id="d" onmouseover="zoomIn(this)" onmouseout="zoomOut(this)"><br><br>
+	<img src="images/5.jpg" class="x" onmouseenter="zoom1(this)">
+	<img src="images/6.jpeg" class="x" onmouseenter="zoom1(this)">
+	<img src="images/1.jpg" class="x" onmouseenter="zoom1(this)">
+	<div><img src="" id="z" class="z1"></div>
+</body>
+</html>

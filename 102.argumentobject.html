@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Argument Object</title>
+</head>
+<body>
+	<script>
+		function display(a,b) {
+			document.write(a + " " + b + "<hr>");
+			for(i=0; i<arguments.length; i++) {
+				document.write(arguments[i] + " ");
+			}
+		}
+		display(10,20,30,40);
+	</script>
+</body>
+</html>

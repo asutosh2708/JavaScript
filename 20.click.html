@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<input type="text" id="a">
+	<input type="button" id="b" value="Click">
+	<script>
+		document.getElementById("b").addEventListener("click",show);
+		function show() {
+			var c = document.getElementById("a").value;
+			alert(c);
+		}
+	</script>
+</body>
+</html>

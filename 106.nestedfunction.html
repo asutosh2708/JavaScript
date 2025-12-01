@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Nested Function</title>
+</head>
+<body>
+	<script>
+		function myfun(a,b) {
+			document.write("<br>I am in outer function and argument is : " + a + " " + b);
+			function findSquare(x) {
+				document.write("<br>I am in outer function and argument is : " + x);
+				return x*x;
+			}
+			return Math.sqrt(findSquare(a) + findSquare(b));
+		}
+		var result = myfun(4,5);
+		document.write("<hr>Result is : " + result);
+	</script>
+</body>
+</html>

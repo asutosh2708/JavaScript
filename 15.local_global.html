@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var a = 10;//global variable
+		function show() {
+			document.write("<br>Global : " + a);
+		}
+		show();
+		function display() {
+			document.write("<br>Global : " + a);
+		}
+		display();
+		function fun1() {
+			document.write("<br>Global : " + a);//undefined as variable memory allocation done but value not defined
+			var a = 20;
+			document.write("<br>Value of a  : " + a);
+		}
+		fun1();
+	</script>
+	<input type="submit">
+</body>
+</html>

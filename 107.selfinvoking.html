@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Self Invoking</title>
+</head>
+<body>
+	<p id="a"></p>
+	<script>
+		(function() {
+			document.getElementById("a").innerHTML = "Hello";
+		})();
+	</script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+</head>
+<body>
+	<script>
+		var arr = [10,20,30,20];
+		document.write("<br>" + arr);
+		document.write("<br>" + arr.indexOf(20));
+		document.write("<br>" + arr.lastIndexOf(20));
+		document.write("<br>" + arr.concat(100,"Raja",8.9,'A'));
+		var brr = [10,20,11,100,40,5];
+		document.write("<br>" + brr);
+		document.write("<br>" + brr.sort());
+		document.write("<br>" + brr.reverse());
+		var crr = ["asutosh","sujit","subham","avinash","roshan","saswat"];
+		document.write(crr);
+		document.write("<br>" + crr);
+		document.write("<br>" + crr.sort());
+		brr.sort(function(a,b) {
+			return a-b;
+		});
+		document.write("<br>" + brr);
+		brr.sort(function(a,b) {
+			return b-a;
+		});
+		document.write("<br>" + brr);
+	</script>
+</body>
+</html>
